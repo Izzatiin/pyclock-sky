@@ -6,8 +6,8 @@ Tersedia dua versi:
 
 | File | Deskripsi |
 |---|---|
-| `jam_analog.py` | Versi dekoratif — bintang & planet ditampilkan sebagai hiasan visual (posisi tidak akurat secara astronomi). |
-| `jam_analog_akurat.py` | Versi akurat — fase bulan dan daftar planet yang sedang terlihat dihitung dari data astronomi asli (via library `skyfield`). |
+| `jam.py` | Versi dekoratif — bintang & planet ditampilkan sebagai hiasan visual (posisi tidak akurat secara astronomi). |
+| `jam.py` | Versi akurat — fase bulan dan daftar planet yang sedang terlihat dihitung dari data astronomi asli (via library `skyfield`). |
 
 ## Fitur
 
@@ -25,7 +25,7 @@ Tersedia dua versi:
 Tidak perlu instalasi tambahan — hanya menggunakan library bawaan Python (`tkinter`, `math`, `time`, `random`).
 
 ```bash
-python jam_analog.py
+python jam.py
 ```
 
 ### Versi akurat (`jam_analog_akurat.py`)
@@ -33,7 +33,7 @@ Perlu library `skyfield`:
 
 ```bash
 pip install skyfield
-python jam_analog_akurat.py
+python jam.py
 ```
 
 > Saat pertama kali dijalankan, `skyfield` akan otomatis mengunduh file data astronomi `de421.bsp` (~17 MB) dari NASA/JPL. Pastikan ada koneksi internet saat run pertama — setelah itu file tersimpan lokal dan tidak perlu diunduh ulang.
